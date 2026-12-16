@@ -1,0 +1,10 @@
+
+=== Câu 1: mỗi chương trình một hàng đợi riêng, đăng ký 1 môn ===
+[Email] đang chờ thông báo ở hàng đợi 'q.email' (Ctrl+C để tắt)
+[Học phí] đang chờ thông báo ở hàng đợi 'q.hoc_phi' (Ctrl+C để tắt)
+[TKB] đang chờ thông báo ở hàng đợi 'q.tkb' (Ctrl+C để tắt)
+$ python dang_ky.py gui SV001 INT3105 3
+[Email] Đã gửi email cho SV001: đăng ký thành công môn INT3105 (thông báo 3550ec74)
+[Đăng ký] Đã gửi 3550ec74: SV001 đăng ký INT3105 (3 TC)
+[Học phí] 3550ec74: SV001 INT3105 3 TC = +1.200.000đ, tổng 1.200.000đ
+[TKB] SV001 có 1 môn: INT3105

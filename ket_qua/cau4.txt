@@ -1,0 +1,50 @@
+
+=== Câu 4: thêm chương trình Thống kê, không sửa dang_ky.py ===
+[Email] đang chờ thông báo ở hàng đợi 'q.email' (Ctrl+C để tắt)
+[Học phí] đang chờ thông báo ở hàng đợi 'q.hoc_phi' (Ctrl+C để tắt)
+[TKB] đang chờ thông báo ở hàng đợi 'q.tkb' (Ctrl+C để tắt)
+$ python dang_ky.py gui SV001 INT3105 3
+[Email] Đã gửi email cho SV001: đăng ký thành công môn INT3105 (thông báo 86bdd63e)
+[Đăng ký] Đã gửi 86bdd63e: SV001 đăng ký INT3105 (3 TC)
+[TKB] SV001 có 1 môn: INT3105
+[Học phí] 86bdd63e: SV001 INT3105 3 TC = +1.200.000đ, tổng 1.200.000đ
+$ python dang_ky.py gui SV002 INT3105 3
+[Email] Đã gửi email cho SV002: đăng ký thành công môn INT3105 (thông báo 91c8a490)
+[Đăng ký] Đã gửi 91c8a490: SV002 đăng ký INT3105 (3 TC)
+[TKB] SV002 có 1 môn: INT3105
+[Học phí] 91c8a490: SV002 INT3105 3 TC = +1.200.000đ, tổng 1.200.000đ
+>>> BẬT thêm Thống kê
+[Thống kê] đang chờ thông báo ở hàng đợi 'q.thong_ke' (Ctrl+C để tắt)
+$ python dang_ky.py gui SV003 INT3105 3
+[Email] Đã gửi email cho SV003: đăng ký thành công môn INT3105 (thông báo e08bd689)
+[Đăng ký] Đã gửi e08bd689: SV003 đăng ký INT3105 (3 TC)
+[Thống kê] sĩ số -> INT3105: 1
+[Học phí] e08bd689: SV003 INT3105 3 TC = +1.200.000đ, tổng 1.200.000đ
+[TKB] SV003 có 1 môn: INT3105
+$ rabbitmqctl list_bindings source_name destination_name
+source_name	destination_name
+	q.tkb
+	q.email
+	q.thong_ke
+	q.hoc_phi
+dang_ky	q.hoc_phi
+dang_ky	q.thong_ke
+dang_ky	q.tkb
+dang_ky	q.email
+>>> Gửi lại thông báo cũ để Thống kê đếm đủ
+$ python dang_ky.py gui-lai tat-ca
+[Email] Đã gửi email cho SV001: đăng ký thành công môn INT3105 (thông báo 86bdd63e)
+[Đăng ký] GỬI LẠI 86bdd63e: SV001 đăng ký INT3105 (3 TC)
+[Email] Đã gửi email cho SV002: đăng ký thành công môn INT3105 (thông báo 91c8a490)
+[Đăng ký] GỬI LẠI 91c8a490: SV002 đăng ký INT3105 (3 TC)
+[Email] Đã gửi email cho SV003: đăng ký thành công môn INT3105 (thông báo e08bd689)
+[Đăng ký] GỬI LẠI e08bd689: SV003 đăng ký INT3105 (3 TC)
+[TKB] SV001 có 1 môn: INT3105
+[Học phí] Bỏ qua thông báo trùng 86bdd63e, tổng của SV001 vẫn là 1.200.000đ
+[Thống kê] sĩ số -> INT3105: 2
+[Học phí] Bỏ qua thông báo trùng 91c8a490, tổng của SV002 vẫn là 1.200.000đ
+[TKB] SV002 có 1 môn: INT3105
+[TKB] SV003 có 1 môn: INT3105
+[Học phí] Bỏ qua thông báo trùng e08bd689, tổng của SV003 vẫn là 1.200.000đ
+[Thống kê] sĩ số -> INT3105: 3
+[Thống kê] sĩ số -> INT3105: 3

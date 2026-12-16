@@ -1,0 +1,18 @@
+
+=== Câu 5 - SAI: không chống trùng ===
+[Học phí] đang chờ thông báo ở hàng đợi 'q.hoc_phi' (Ctrl+C để tắt)
+$ python dang_ky.py gui SV001 INT3105 3
+[Đăng ký] Đã gửi 78d47bbc: SV001 đăng ký INT3105 (3 TC)
+[Học phí] 78d47bbc: SV001 INT3105 3 TC = +1.200.000đ, tổng 1.200.000đ
+$ python dang_ky.py gui-lai cuoi
+[Đăng ký] GỬI LẠI 78d47bbc: SV001 đăng ký INT3105 (3 TC)
+[Học phí] 78d47bbc: SV001 INT3105 3 TC = +1.200.000đ, tổng 2.400.000đ
+
+=== Câu 5 - SỬA: nhớ mã thông báo đã xử lý ===
+[Học phí] đang chờ thông báo ở hàng đợi 'q.hoc_phi' (Ctrl+C để tắt)
+$ python dang_ky.py gui SV001 INT3105 3
+[Đăng ký] Đã gửi 0eb13005: SV001 đăng ký INT3105 (3 TC)
+[Học phí] 0eb13005: SV001 INT3105 3 TC = +1.200.000đ, tổng 1.200.000đ
+$ python dang_ky.py gui-lai cuoi
+[Đăng ký] GỬI LẠI 0eb13005: SV001 đăng ký INT3105 (3 TC)
+[Học phí] Bỏ qua thông báo trùng 0eb13005, tổng của SV001 vẫn là 1.200.000đ

@@ -1,0 +1,21 @@
+
+=== Câu 2: cả 3 cùng đọc MỘT hàng đợi, đăng ký 6 môn ===
+[Email] đang chờ thông báo ở hàng đợi 'q.chung' (Ctrl+C để tắt)
+[Học phí] đang chờ thông báo ở hàng đợi 'q.chung' (Ctrl+C để tắt)
+[TKB] đang chờ thông báo ở hàng đợi 'q.chung' (Ctrl+C để tắt)
+$ rabbitmqctl list_queues name messages consumers
+name	messages	consumers
+q.chung	0	3
+$ python dang_ky.py demo 6
+[Email] Đã gửi email cho SV001: đăng ký thành công môn INT3105 (thông báo aeac33e4)
+[Đăng ký] Đã gửi aeac33e4: SV001 đăng ký INT3105 (3 TC)
+[Đăng ký] Đã gửi 967d7116: SV001 đăng ký INT2204 (3 TC)
+[Học phí] 967d7116: SV001 INT2204 3 TC = +1.200.000đ, tổng 1.200.000đ
+[Đăng ký] Đã gửi 09713043: SV001 đăng ký MAT1041 (4 TC)
+[TKB] SV001 có 1 môn: MAT1041
+[Email] Đã gửi email cho SV001: đăng ký thành công môn PHY1100 (thông báo f7a2469e)
+[Đăng ký] Đã gửi f7a2469e: SV001 đăng ký PHY1100 (3 TC)
+[Đăng ký] Đã gửi 0a7efc7e: SV001 đăng ký INT2211 (4 TC)
+[Đăng ký] Đã gửi 3d988fd9: SV001 đăng ký POL1001 (2 TC)
+[Học phí] 0a7efc7e: SV001 INT2211 4 TC = +1.600.000đ, tổng 2.800.000đ
+[TKB] SV001 có 2 môn: MAT1041, POL1001
